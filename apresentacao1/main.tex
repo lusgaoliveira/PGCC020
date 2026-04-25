@@ -1,0 +1,78 @@
+\documentclass{beamer}
+\usepackage[utf8]{inputenc}
+
+% Escolhe um tema base
+\usetheme{default}
+% ===== CORES =====
+\definecolor{minhacor}{RGB}{0,206,200}
+\setbeamercolor{structure}{fg=minhacor}
+
+\setbeamercolor{frametitle}{bg=minhacor, fg=white}
+\setbeamercolor{title}{fg=minhacor}
+
+% ===== FONTES =====
+\setbeamerfont{title}{series=\bfseries, size=\Large}
+\setbeamerfont{frametitle}{series=\bfseries}
+
+% ===== CABEÇALHO / RODAPÉ =====
+\setbeamertemplate{footline}{
+  \leavevmode%
+  \hbox{
+    \begin{beamercolorbox}[wd=.5\paperwidth,ht=2.5ex,dp=1ex,left]{author in head/foot}
+      \hspace{1em}Lucas Oliveira
+    \end{beamercolorbox}
+    \begin{beamercolorbox}[wd=.5\paperwidth,ht=2.5ex,dp=1ex,right]{date in head/foot}
+      \insertframenumber{} / \inserttotalframenumber \hspace{1em}
+    \end{beamercolorbox}
+  }
+  \vskip0pt
+}
+\setbeamerfont{section in toc}{size=\normalsize}
+
+\setbeamertemplate{section in toc}{
+  \leavevmode
+  \leftskip=1em
+  \inserttocsection\par
+  \vspace{0.3em}
+}
+% Remove símbolos de navegação
+\setbeamertemplate{navigation symbols}{}
+
+% ===== DOCUMENTO =====
+\title{Artigo: KaspaFog: uma abordagem na névoa para o gerenciamento defontes e cargas de eletricidade de uma Microgrid com foco na redução energética}
+\author{Lucas}
+\date{\today}
+
+\begin{document}
+
+\frame{\titlepage}
+
+\begin{frame}{Sumário}
+  \tableofcontents
+\end{frame}
+
+\section{Introdução}
+    \begin{frame}{Exemplo}
+        Conteúdo aqui.
+    \end{frame}
+
+\section{Smart Grids, Microgrids e Nanogrids}
+    \begin{frame}{Exemplo}
+        Conteúdo aqui.
+    \end{frame}
+
+\section{Trabalhos relacionados}
+    \begin{frame}{Exemplo}
+        Conteúdo aqui.
+    \end{frame}
+
+\section{KaspaFog}
+    \begin{frame}{Exemplo}
+        Conteúdo aqui.
+    \end{frame}
+\section{Conclusão}
+    \begin{frame}{Exemplo}
+        Conteúdo aqui.
+    \end{frame}
+\end{document}
+

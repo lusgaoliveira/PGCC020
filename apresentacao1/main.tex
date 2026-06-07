@@ -1,78 +1,393 @@
 \documentclass{beamer}
-\usepackage[utf8]{inputenc}
-
-% Escolhe um tema base
+\usepackage{fontspec}
+\usepackage{graphicx} 
+\graphicspath{ {./images/} } 
+\setsansfont{JetBrains Mono}
+\setmainfont{JetBrains Mono}
+\setmonofont{JetBrains Mono}
 \usetheme{default}
-% ===== CORES =====
 \definecolor{minhacor}{RGB}{0,206,200}
+\definecolor{frametitlefg}{HTML}{EEE8D5}
+\definecolor{solarizedbg}{HTML}{FDF6E3}
+\setbeamercolor{background canvas}{bg=solarizedbg}
 \setbeamercolor{structure}{fg=minhacor}
-
-\setbeamercolor{frametitle}{bg=minhacor, fg=white}
+\setbeamercolor{frametitle}{bg=minhacor, fg=frametitlefg}
 \setbeamercolor{title}{fg=minhacor}
-
-% ===== FONTES =====
-\setbeamerfont{title}{series=\bfseries, size=\Large}
+\setbeamerfont{title}{series=\bfseries, size=\large}
 \setbeamerfont{frametitle}{series=\bfseries}
-
-% ===== CABEÇALHO / RODAPÉ =====
 \setbeamertemplate{footline}{
   \leavevmode%
   \hbox{
-    \begin{beamercolorbox}[wd=.5\paperwidth,ht=2.5ex,dp=1ex,left]{author in head/foot}
-      \hspace{1em}Lucas Oliveira
+    \begin{beamercolorbox}[wd=.5\paperwidth,ht=2.0ex,dp=1ex,left]{author in head/foot}
+      \hspace{.5em}Lucas Oliveira
     \end{beamercolorbox}
-    \begin{beamercolorbox}[wd=.5\paperwidth,ht=2.5ex,dp=1ex,right]{date in head/foot}
-      \insertframenumber{} / \inserttotalframenumber \hspace{1em}
+    \begin{beamercolorbox}[wd=.5\paperwidth,ht=2.0ex,dp=1ex,right]{date in head/foot}
+      \insertframenumber{} / \inserttotalframenumber \hspace{1.8em}
     \end{beamercolorbox}
   }
   \vskip0pt
 }
 \setbeamerfont{section in toc}{size=\normalsize}
-
 \setbeamertemplate{section in toc}{
   \leavevmode
   \leftskip=1em
-  \inserttocsection\par
-  \vspace{0.3em}
+  \inserttocsectionnumber.~\inserttocsection\par
+  \vspace{0.1em}
 }
-% Remove símbolos de navegação
 \setbeamertemplate{navigation symbols}{}
-
-% ===== DOCUMENTO =====
-\title{Artigo: KaspaFog: uma abordagem na névoa para o gerenciamento defontes e cargas de eletricidade de uma Microgrid com foco na redução energética}
-\author{Lucas}
+\title{Review: Achieving Sustainable Smart Cities through Geospatial
+Data-Driven Approaches}
+\author{}
 \date{\today}
 
 \begin{document}
 
-\frame{\titlepage}
-
-\begin{frame}{Sumário}
-  \tableofcontents
+\begin{frame}
+  \titlepage
 \end{frame}
 
+\begin{frame}{Sumário}
+\small
+\tableofcontents[hideallsubsections]
+\end{frame}
+
+% ── Seção 1 ──────────────────────────────────────────────────────────────────
 \section{Introdução}
-    \begin{frame}{Exemplo}
-        Conteúdo aqui.
-    \end{frame}
 
-\section{Smart Grids, Microgrids e Nanogrids}
-    \begin{frame}{Exemplo}
-        Conteúdo aqui.
-    \end{frame}
+\begin{frame}{Introdução}
+\small
 
-\section{Trabalhos relacionados}
-    \begin{frame}{Exemplo}
-        Conteúdo aqui.
-    \end{frame}
+\begin{itemize}
+    \item Urbanização acelerada aumenta a demanda por serviços urbanos inteligentes
 
-\section{KaspaFog}
-    \begin{frame}{Exemplo}
-        Conteúdo aqui.
-    \end{frame}
-\section{Conclusão}
-    \begin{frame}{Exemplo}
-        Conteúdo aqui.
-    \end{frame}
+    \item Cidades inteligentes buscam unir:
+    \begin{itemize}
+        \item Eficiência
+        \item Sustentabilidade
+        \item Inclusão social
+    \end{itemize}
+
+    \item Abordagens \textbf{data-driven} utilizam Big Data, IA e Machine Learning para apoiar decisões urbanas
+
+    \item Objetivo: revisar abordagens geoespaciais orientadas a dados para cidades inteligentes sustentáveis
+\end{itemize}
+
+\end{frame}
+
+% ── Seção 2 ──────────────────────────────────────────────────────────────────
+\section{Cidades Inteligentes e Sustentabilidade}
+
+\begin{frame}{Cidades Inteligentes e Sustentabilidade}
+\small
+
+\begin{itemize}
+
+    \item Cidade inteligente: uso de TICs para otimizar recursos e serviços urbanos
+
+    \item Alinhamento ao \textbf{ODS 11} e outros objetivos da ONU
+
+    \item Sustentabilidade baseada em três pilares:
+    \begin{itemize}
+        \item Ambiental
+        \item Econômico
+        \item Social
+    \end{itemize}
+
+    \item Dados geoespaciais auxiliam o monitoramento e a tomada de decisão
+
+    \item Participação cidadã melhora a qualidade e a diversidade dos dados
+\end{itemize}
+
+\end{frame}
+
+% ── Seção 3 ──────────────────────────────────────────────────────────────────
+\section{Processamento de Dados Geoespaciais}
+
+\subsection{Sistemas de Informação Geográficos}
+\begin{frame}{Sistemas de Informação Geográficos (SIG)}
+\small
+
+\begin{minipage}[t]{0.55\textwidth}
+\vspace{0pt}
+\begin{itemize}
+    \item Armazenam, manipulam e analisam dados georreferenciados (latitude, longitude, altitude)
+    \item Suportam transporte inteligente, monitoramento de risco, governança e gestão de emergências
+    \item Permitem sobrepor camadas de informação espacial para apoio à decisão
+\end{itemize}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.38\textwidth}
+\vspace{0pt}
+\centering
+
+\includegraphics[width=0.9\linewidth,height=3cm]{sig-data.png}
+
+{\scriptsize Figura 1: Estrutura de dados geoespaciais}
+
+\vspace{0.3cm}
+
+\includegraphics[width=0.9\linewidth,height=3cm]{sigs.png}
+
+{\scriptsize Figura 2: Interface do QGIS}
+
+\end{minipage}
+
+\end{frame}
+
+\subsection{Sensoriamento Remoto}
+\begin{frame}{Sensoriamento Remoto}
+\small
+
+\begin{minipage}[t]{0.40\textwidth}
+\vspace{0pt}
+\centering
+
+\includegraphics[width=0.9\linewidth,height=3.2cm]{remote-sensing.png}
+
+{\tiny (a) Funcionamento de sensoriamento remoto.}
+
+\vspace{0.3cm}
+
+\includegraphics[width=0.9\linewidth,height=3.2cm]{remote-sensing-types.png}
+
+{\tiny (b) Modos de coleta.}
+
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.55\textwidth}
+\vspace{0pt}
+
+\begin{itemize}
+    \item Coleta de dados à distância, sem contato físico direto com o objeto de estudo
+    \item \textbf{Coleta passiva}: satélites como Sentinel-2 e Landsat captam radiação solar refletida
+    \item \textbf{Coleta ativa}: radar e LiDAR emitem e recebem sinais próprios
+    \item Pode ser integrado com crowdsourcing e Big Data para análise ética e equitativa
+\end{itemize}
+
+\end{minipage}
+
+\end{frame}
+
+\subsection{Sensores IoT}
+\begin{frame}{Sensores IoT}
+\small
+
+\begin{minipage}[t]{0.55\textwidth}
+\vspace{0pt}
+
+\begin{itemize}
+    \item Dados georreferenciados via GPS permitem localização precisa dos eventos monitorados
+    \item Uso de \textbf{cloud computing} para persistência, processamento e escalabilidade dos dados coletados
+    \item Viabilizam monitoramento contínuo de tráfego, qualidade do ar, consumo de energia, entre outros
+\end{itemize}
+
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.40\textwidth}
+\vspace{0pt}
+\centering
+
+\includegraphics[width=0.9\linewidth,height=3.0cm]{iot-sensor.png}
+
+{\tiny (a) Funcionamento de sensor IoT.}
+
+\vspace{0.3cm}
+
+
+\end{minipage}
+
+\end{frame}
+
+% ── Seção 4 ──────────────────────────────────────────────────────────────────
+% ── Seção 4 ──────────────────────────────────────────────────────────────────
+\section{Conjuntos de dados geoespaciais e gerenciamento de dados georreferenciados}
+ 
+\subsection{Integração de Dados Geoespaciais para Cidades Inteligentes}
+\begin{frame}{Integração de Dados Geoespaciais}
+\small
+  \begin{itemize}
+    \item Metadados de localização enriquecem datasets urbanos, adicionando contexto espacial às informações coletadas
+    \item Tipos de dados integrados:
+      \begin{itemize}
+        \item Imagens de satélite
+        \item Dados IoT em tempo real
+        \item Mapas de infraestrutura
+        \item Eventos históricos e disponibilidade de rede
+      \end{itemize}
+    \item Desafios principais: harmonização e padronização entre formatos heterogêneos (CSV, GeoJSON, ShapeFile, GTFS)
+  \end{itemize}
+\end{frame}
+ 
+\subsection{Fontes de dados e acessibilidade}
+\begin{frame}{Fontes de Dados e Acessibilidade}
+\small
+  \begin{itemize}
+    \item \textbf{Setor público}: iniciativas \textit{Open Data} em cidades como Porto, Barcelona e Nova York disponibilizam dados abertos à sociedade
+    \item \textbf{Setor privado}: dados mais detalhados e granulares, porém com restrições de acesso e uso
+    \item \textbf{Plataformas comunitárias}: OpenStreetMap como exemplo de mapeamento colaborativo e aberto
+    \item Privacidade dos cidadãos é preocupação central em todas as fontes
+  \end{itemize}
+\end{frame}
+ 
+\subsection{Datasets para Sustentabilidade em Cidades Inteligentes}
+\begin{frame}{Datasets para Sustentabilidade}
+\small
+  \begin{itemize}
+    \item Conjuntos de dados cobrem diversas dimensões da sustentabilidade urbana:
+      \begin{itemize}
+        \item Planejamento urbano e uso do solo
+        \item Gestão de desastres e riscos ambientais
+        \item Qualidade do ar e monitoramento ambiental
+        \item Espaços verdes e biodiversidade urbana
+        \item Redes sem fio e conectividade
+        \item Patrimônio cultural e histórico
+      \end{itemize}
+    \item Catalogados na Tabela 2 do artigo revisado
+  \end{itemize}
+\end{frame}
+
+
+% ── Seção 5 ──────────────────────────────────────────────────────────────────
+% ── Seção 5 ──────────────────────────────────────────────────────────────────
+\section{Aplicações sustentáveis para cidades inteligentes}
+
+\subsection{Revisão de Abordagem Dirigida a Dados em Cidades Inteligentes}
+
+\begin{frame}{Revisão da Literatura}
+\small
+
+\begin{itemize}
+    \item 15 trabalhos analisados entre 2019 e 2023
+
+    \item Principais áreas de aplicação:
+    \begin{itemize}
+        \item Gestão de riscos
+        \item Mobilidade urbana
+        \item Agricultura
+        \item Smart grids
+        \item Saúde
+    \end{itemize}
+
+    \item Machine Learning presente na maioria dos estudos
+
+    \item Crescente utilização de:
+    \begin{itemize}
+        \item Sensores IoT
+        \item Sensoriamento remoto
+        \item Dados geoespaciais
+    \end{itemize}
+
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}{Tabela 3 -- Revisão Sistemática}
+\centering
+
+\includegraphics[
+    width=\textwidth,
+    height=0.85\textheight,
+    keepaspectratio
+]{tabela3.png}
+
+\vspace{0.2cm}
+
+{\tiny Tabela 3 -- Trabalhos analisados na revisão sistemática.}
+
+\end{frame}
+
+% ---------------------------------------------------------------------
+
+\subsection{Casos de uso e experiência}
+
+\begin{frame}{Casos de Uso em Cidades Inteligentes}
+\small
+
+\begin{itemize}
+    \item \textbf{Coreia do Sul (All4Land)}
+    \begin{itemize}
+        \item Gêmeo digital de Seul
+        \item Simulações de tráfego, crime e desastres
+    \end{itemize}
+
+    \item \textbf{Países Baixos (PortMaps)}
+    \begin{itemize}
+        \item Gestão portuária baseada em ArcGIS
+    \end{itemize}
+
+    \item \textbf{Romênia (InfoSTB)}
+    \begin{itemize}
+        \item Transporte público em tempo real
+    \end{itemize}
+
+    \item \textbf{Portugal (PGIL)}
+    \begin{itemize}
+        \item Coleta e análise de dados geolocalizados
+        \item Apoio à resposta a eventos críticos
+    \end{itemize}
+
+    \item \textbf{Singapura}
+    \begin{itemize}
+        \item GIS integrado ao planejamento urbano
+        \item Suporte à economia digital e à gestão pública
+    \end{itemize}
+
+\end{itemize}
+
+\end{frame}
+\subsection{O futuro data-driven em cidades inteligentes}
+
+\begin{frame}{O Futuro Data-Driven}
+\small
+
+\begin{itemize}
+    \item Integração de dados:
+    \begin{itemize}
+        \item IoT
+        \item Sensoriamento remoto
+        \item Redes sociais
+    \end{itemize}
+
+    \item Fusão de dados e IA adaptativa
+
+    \item Participação cidadã via dispositivos móveis
+
+    \item Desafios:
+    \begin{itemize}
+        \item Ética
+        \item Privacidade
+        \item Segurança
+    \end{itemize}
+\end{itemize}
+
+\end{frame}
+
+\subsection{Impactos sociais e futuro sustentável}
+
+\begin{frame}{Impactos Sociais e Sustentabilidade}
+\small
+
+\begin{itemize}
+
+    \item Benefícios das cidades inteligentes podem se concentrar em áreas mais desenvolvidas
+
+    \item Regiões vulneráveis exigem maior atenção do planejamento urbano
+
+    \item Prioridades:
+    \begin{itemize}
+        \item Inclusão social
+        \item Participação cidadã
+        \item Uso eficiente de recursos
+        \item Redução das desigualdades
+    \end{itemize}
+
+    \item Tecnologia como ferramenta de sustentabilidade e equidade
+
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}{Fim}
+  Muito obrigado!!
+\end{frame}
 \end{document}
-

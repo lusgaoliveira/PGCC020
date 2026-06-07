@@ -1,5 +1,15 @@
 \beamer@sectionintoc {1}{Introdução}{3}{0}{1}
-\beamer@sectionintoc {2}{Smart Grids, Microgrids e Nanogrids}{4}{0}{2}
-\beamer@sectionintoc {3}{Trabalhos relacionados}{5}{0}{3}
-\beamer@sectionintoc {4}{KaspaFog}{6}{0}{4}
-\beamer@sectionintoc {5}{Conclusão}{7}{0}{5}
+\beamer@sectionintoc {2}{Cidades Inteligentes e Sustentabilidade}{4}{0}{2}
+\beamer@sectionintoc {3}{Processamento de Dados Geoespaciais}{5}{0}{3}
+\beamer@subsectionintoc {3}{1}{Sistemas de Informação Geográficos}{5}{0}{3}
+\beamer@subsectionintoc {3}{2}{Sensoriamento Remoto}{6}{0}{3}
+\beamer@subsectionintoc {3}{3}{Sensores IoT}{7}{0}{3}
+\beamer@sectionintoc {4}{Conjuntos de dados geoespaciais e gerenciamento de dados georreferenciados}{8}{0}{4}
+\beamer@subsectionintoc {4}{1}{Integração de Dados Geoespaciais para Cidades Inteligentes}{8}{0}{4}
+\beamer@subsectionintoc {4}{2}{Fontes de dados e acessibilidade}{9}{0}{4}
+\beamer@subsectionintoc {4}{3}{Datasets para Sustentabilidade em Cidades Inteligentes}{10}{0}{4}
+\beamer@sectionintoc {5}{Aplicações sustentáveis para cidades inteligentes}{11}{0}{5}
+\beamer@subsectionintoc {5}{1}{Revisão de Abordagem Dirigida a Dados em Cidades Inteligentes}{11}{0}{5}
+\beamer@subsectionintoc {5}{2}{Casos de uso e experiência}{13}{0}{5}
+\beamer@subsectionintoc {5}{3}{O futuro data-driven em cidades inteligentes}{14}{0}{5}
+\beamer@subsectionintoc {5}{4}{Impactos sociais e futuro sustentável}{15}{0}{5}

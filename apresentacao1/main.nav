@@ -9,26 +9,64 @@
 \headcommand {\beamer@framepages {3}{3}}
 \headcommand {\beamer@sectionpages {3}{3}}
 \headcommand {\beamer@subsectionpages {3}{3}}
-\headcommand {\sectionentry {2}{Smart Grids, Microgrids e Nanogrids}{4}{Smart Grids, Microgrids e Nanogrids}{0}}
+\headcommand {\sectionentry {2}{Cidades Inteligentes e Sustentabilidade}{4}{Cidades Inteligentes e Sustentabilidade}{0}}
 \headcommand {\slideentry {2}{0}{1}{4/4}{}{0}}
 \headcommand {\beamer@framepages {4}{4}}
 \headcommand {\beamer@sectionpages {4}{4}}
 \headcommand {\beamer@subsectionpages {4}{4}}
-\headcommand {\sectionentry {3}{Trabalhos relacionados}{5}{Trabalhos relacionados}{0}}
-\headcommand {\slideentry {3}{0}{1}{5/5}{}{0}}
+\headcommand {\sectionentry {3}{Processamento de Dados Geoespaciais}{5}{Processamento de Dados Geoespaciais}{0}}
+\headcommand {\beamer@subsectionpages {5}{4}}
+\headcommand {\beamer@subsectionentry {0}{3}{1}{5}{Sistemas de Informação Geográficos}}
+\headcommand {\slideentry {3}{1}{1}{5/5}{Sistemas de Informação Geográficos}{0}}
 \headcommand {\beamer@framepages {5}{5}}
-\headcommand {\beamer@sectionpages {5}{5}}
 \headcommand {\beamer@subsectionpages {5}{5}}
-\headcommand {\sectionentry {4}{KaspaFog}{6}{KaspaFog}{0}}
-\headcommand {\slideentry {4}{0}{1}{6/6}{}{0}}
+\headcommand {\beamer@subsectionentry {0}{3}{2}{6}{Sensoriamento Remoto}}
+\headcommand {\slideentry {3}{2}{1}{6/6}{Sensoriamento Remoto}{0}}
 \headcommand {\beamer@framepages {6}{6}}
-\headcommand {\beamer@sectionpages {6}{6}}
 \headcommand {\beamer@subsectionpages {6}{6}}
-\headcommand {\sectionentry {5}{Conclusão}{7}{Conclusão}{0}}
-\headcommand {\slideentry {5}{0}{1}{7/7}{}{0}}
+\headcommand {\beamer@subsectionentry {0}{3}{3}{7}{Sensores IoT}}
+\headcommand {\slideentry {3}{3}{1}{7/7}{Sensores IoT}{0}}
 \headcommand {\beamer@framepages {7}{7}}
-\headcommand {\beamer@partpages {1}{7}}
+\headcommand {\beamer@sectionpages {5}{7}}
 \headcommand {\beamer@subsectionpages {7}{7}}
-\headcommand {\beamer@sectionpages {7}{7}}
-\headcommand {\beamer@documentpages {7}}
-\headcommand {\gdef \inserttotalframenumber {7}}
+\headcommand {\sectionentry {4}{Conjuntos de dados geoespaciais e gerenciamento de dados georreferenciados}{8}{Conjuntos de dados geoespaciais e gerenciamento de dados georreferenciados}{0}}
+\headcommand {\beamer@subsectionpages {8}{7}}
+\headcommand {\beamer@subsectionentry {0}{4}{1}{8}{Integração de Dados Geoespaciais para Cidades Inteligentes}}
+\headcommand {\slideentry {4}{1}{1}{8/8}{Integração de Dados Geoespaciais para Cidades Inteligentes}{0}}
+\headcommand {\beamer@framepages {8}{8}}
+\headcommand {\beamer@subsectionpages {8}{8}}
+\headcommand {\beamer@subsectionentry {0}{4}{2}{9}{Fontes de dados e acessibilidade}}
+\headcommand {\slideentry {4}{2}{1}{9/9}{Fontes de dados e acessibilidade}{0}}
+\headcommand {\beamer@framepages {9}{9}}
+\headcommand {\beamer@subsectionpages {9}{9}}
+\headcommand {\beamer@subsectionentry {0}{4}{3}{10}{Datasets para Sustentabilidade em Cidades Inteligentes}}
+\headcommand {\slideentry {4}{3}{1}{10/10}{Datasets para Sustentabilidade em Cidades Inteligentes}{0}}
+\headcommand {\beamer@framepages {10}{10}}
+\headcommand {\beamer@sectionpages {8}{10}}
+\headcommand {\beamer@subsectionpages {10}{10}}
+\headcommand {\sectionentry {5}{Aplicações sustentáveis para cidades inteligentes}{11}{Aplicações sustentáveis para cidades inteligentes}{0}}
+\headcommand {\beamer@subsectionpages {11}{10}}
+\headcommand {\beamer@subsectionentry {0}{5}{1}{11}{Revisão de Abordagem Dirigida a Dados em Cidades Inteligentes}}
+\headcommand {\slideentry {5}{1}{1}{11/11}{Revisão de Abordagem Dirigida a Dados em Cidades Inteligentes}{0}}
+\headcommand {\beamer@framepages {11}{11}}
+\headcommand {\slideentry {5}{1}{2}{12/12}{Revisão de Abordagem Dirigida a Dados em Cidades Inteligentes}{0}}
+\headcommand {\beamer@framepages {12}{12}}
+\headcommand {\beamer@subsectionpages {11}{12}}
+\headcommand {\beamer@subsectionentry {0}{5}{2}{13}{Casos de uso e experiência}}
+\headcommand {\slideentry {5}{2}{1}{13/13}{Casos de uso e experiência}{0}}
+\headcommand {\beamer@framepages {13}{13}}
+\headcommand {\beamer@subsectionpages {13}{13}}
+\headcommand {\beamer@subsectionentry {0}{5}{3}{14}{O futuro data-driven em cidades inteligentes}}
+\headcommand {\slideentry {5}{3}{1}{14/14}{O futuro data-driven em cidades inteligentes}{0}}
+\headcommand {\beamer@framepages {14}{14}}
+\headcommand {\beamer@subsectionpages {14}{14}}
+\headcommand {\beamer@subsectionentry {0}{5}{4}{15}{Impactos sociais e futuro sustentável}}
+\headcommand {\slideentry {5}{4}{1}{15/15}{Impactos sociais e futuro sustentável}{0}}
+\headcommand {\beamer@framepages {15}{15}}
+\headcommand {\slideentry {5}{4}{2}{16/16}{Impactos sociais e futuro sustentável}{0}}
+\headcommand {\beamer@framepages {16}{16}}
+\headcommand {\beamer@partpages {1}{16}}
+\headcommand {\beamer@subsectionpages {15}{16}}
+\headcommand {\beamer@sectionpages {11}{16}}
+\headcommand {\beamer@documentpages {16}}
+\headcommand {\gdef \inserttotalframenumber {16}}
